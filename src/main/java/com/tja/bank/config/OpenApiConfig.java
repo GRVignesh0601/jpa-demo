@@ -1,4 +1,4 @@
-package com.tja.bank.util;
+package com.tja.bank.config;
 
 import io.swagger.v3.oas.annotations.ExternalDocumentation;
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
